@@ -2,7 +2,7 @@
 
 **Responsável:** Prof. Dr. Fabrício Correia de Oliveira (UTFPR – Campus Santa Helena, GAMBI-TEC)
 **Documento:** planejamento interno de pesquisa (versão 1)
-**Repositórios relacionados:** `fcoliveira-utfpr/soybean_yield_forecasts`, `fcoliveira-utfpr/aquacrop_ml`
+**Repositórios relacionados:** `fcoliveira-utfpr/soybean_yield_forecasts`, `fcoliveira-utfpr/aquacrop_ml`, `fcoliveira-utfpr/emulator_crop`
 
 ---
 
